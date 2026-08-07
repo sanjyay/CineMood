@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "queries": [
+    {"query_id": "dark_cerebral_scifi", "text": "dark cerebral science fiction"},
+    {"query_id": "light_family_adventure", "text": "light family adventure"},
+    {"query_id": "surreal_comedy", "text": "surreal comedy"},
+    {"query_id": "psychological_thriller", "text": "psychological thriller"},
+    {"query_id": "romantic_tearjerker", "text": "romantic tearjerker"},
+    {"query_id": "slow_atmospheric_drama", "text": "slow atmospheric drama"},
+    {"query_id": "crime_mystery", "text": "crime mystery"},
+    {"query_id": "feel_good_comedy", "text": "feel-good comedy"}
+  ]
+}

@@ -1,0 +1,52 @@
+[tfidf]
+# Ignore corpus-unique noise while retaining uncommon concepts.
+min_document_frequency = 2
+# Corpus-wide template words carry no retrieval value.
+max_document_frequency = 0.95
+ngram_min = 1
+ngram_max = 2
+sublinear_term_frequency = true
+strip_accents = "unicode"
+
+[sentence_embeddings]
+# 22.7M parameters, 384 dimensions, and trained specifically for semantic search.
+model_name = "sentence-transformers/multi-qa-MiniLM-L6-cos-v1"
+model_revision = "b207367332321f8e44f96e224ef15bc607f4dbf0"
+batch_size = 128
+device = "cpu"
+normalize_embeddings = true
+random_seed = 42
+
+[quality_ranking]
+# The 75th percentile of rated-movie interaction counts supplies a robust,
+# reproducible amount of prior evidence without using a hand-picked count.
+prior_count_quantile = 0.75
+# MovieLens 25M's documented and validated rating scale.
+minimum_rating = 0.5
+maximum_rating = 5.0
+# Semantic relevance remains dominant: it outweighs both auxiliary signals combined.
+semantic_weight = 0.80
+quality_weight = 0.15
+confidence_weight = 0.05
+# Discovery preference is -1 (mainstream), 0 (exact Phase 5), or +1 (hidden gems).
+# Centering popularity at 0.5 bounds the absolute score movement to 0.04.
+discovery_strength = 0.08
+# Counts are compressed by log1p and scaled at the rated-catalog 99th percentile.
+popularity_reference_quantile = 0.99
+# Obscure movies receive a hidden-gem boost only when all three general guards pass.
+hidden_gem_min_semantic_score = 0.65
+hidden_gem_min_quality_score = 0.60
+hidden_gem_min_confidence = 0.10
+
+[diversity_reranking]
+# MMR lambda: 1.0 preserves Phase 5 order; lower values increasingly penalize
+# similarity to already-selected movies. The benchmark compares fixed alternatives.
+relevance_tradeoff = 0.80
+
+[negative_preferences]
+# Cosine similarity is first mapped from [-1, 1] to [0, 1]. Similarities at or
+# below this level do not activate an exclusion penalty.
+activation_threshold = 0.60
+# Maximum subtraction from the existing Phase 7 relevance score. Multiple
+# phrases use max aggregation, so adding phrases cannot stack beyond this bound.
+penalty_weight = 0.20

@@ -1,0 +1,17 @@
+[semantic_profiles]
+# Distribution-derived quality floor: median 14 qualifying concepts per covered movie.
+min_tag_relevance = 0.70
+# Bounds text length for unusually broad movies (uncapped p90 is 34 concepts).
+max_genome_tags = 20
+
+# Case-insensitive full-match patterns for provenance, award, collection, or
+# generic acclaim labels that do not describe a movie's content, mood, or style.
+excluded_tag_patterns = [
+  "imdb top 250",
+  "criterion",
+  "oscar( \\(.*\\))?",
+  "golden globe( \\(.*\\))?",
+  "afi 100",
+  "great movie",
+  "masterpiece",
+]

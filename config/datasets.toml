@@ -1,0 +1,14 @@
+[movielens]
+# MovieLens 25M is stable and, unlike 32M, bundles the Tag Genome required by CineMood.
+name = "ml-25m"
+url = "https://files.grouplens.org/datasets/movielens/ml-25m.zip"
+archive_md5 = "6b51fb2759a8657d3bfcbfc42b592ada"
+archive_root = "ml-25m"
+required_files = [
+  "movies.csv",
+  "ratings.csv",
+  "tags.csv",
+  "genome-scores.csv",
+  "genome-tags.csv",
+  "links.csv",
+]

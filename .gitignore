@@ -1,0 +1,42 @@
+# Project-local Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Test, lint, type-check, and coverage caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets and local environment overrides
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
+
+# Raw MovieLens source data (downloaded; redistribution is restricted)
+data/raw/
+
+# Reproducible intermediate and processed MovieLens-derived data
+data/intermediate/
+data/processed/
+
+# Locally generated model and ranking artifacts
+# These include MovieLens-derived metadata and are not public-repository assets.
+data/models/
+data/experiments/
+
+# Reproducible evaluation output; reports may contain MovieLens movie metadata.
+reports/*.json
+reports/*.md
+reports/*.part
+
+# Temporary files written by atomic artifact builders
+*.part

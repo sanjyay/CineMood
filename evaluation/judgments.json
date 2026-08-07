@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "queries": [
+    {"query_id": "dark_cerebral_scifi", "status": "unjudged", "reviewer": null, "judgments": []},
+    {"query_id": "light_family_adventure", "status": "unjudged", "reviewer": null, "judgments": []},
+    {"query_id": "surreal_comedy", "status": "unjudged", "reviewer": null, "judgments": []},
+    {"query_id": "psychological_thriller", "status": "unjudged", "reviewer": null, "judgments": []},
+    {"query_id": "romantic_tearjerker", "status": "unjudged", "reviewer": null, "judgments": []},
+    {"query_id": "slow_atmospheric_drama", "status": "unjudged", "reviewer": null, "judgments": []},
+    {"query_id": "crime_mystery", "status": "unjudged", "reviewer": null, "judgments": []},
+    {"query_id": "feel_good_comedy", "status": "unjudged", "reviewer": null, "judgments": []}
+  ]
+}

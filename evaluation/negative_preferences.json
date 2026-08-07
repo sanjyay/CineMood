@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "queries": [
+    {"query_id": "dark_cerebral_scifi", "negative_phrases": ["graphic violence", "slapstick comedy"]},
+    {"query_id": "light_family_adventure", "negative_phrases": ["graphic violence"]},
+    {"query_id": "surreal_comedy", "negative_phrases": ["romance"]},
+    {"query_id": "psychological_thriller", "negative_phrases": ["graphic violence"]},
+    {"query_id": "romantic_tearjerker", "negative_phrases": ["slapstick comedy"]},
+    {"query_id": "slow_atmospheric_drama", "negative_phrases": ["action spectacle"]},
+    {"query_id": "crime_mystery", "negative_phrases": ["graphic violence"]},
+    {"query_id": "feel_good_comedy", "negative_phrases": ["romance"]}
+  ]
+}
